@@ -13,7 +13,7 @@ data class PlateColors(val fill: Int, val symbol: Int, val ring: Int)
 private const val MIN_CONTRAST = 4.5
 
 /**
- * Placa no padrão da ALOY e do Atlas (fundo bem escuro, símbolo de traço por cima), derivada do destaque
+ * Placa escura opaca (fundo bem escuro, símbolo de traço por cima), derivada do destaque
  * do launcher, que já segue a cor escolhida, o horário e o papel de parede: a placa leva o matiz dele.
  * [light] vai de 0 (quase preto) a 1 (escuro mais aberto). O símbolo fica na cor do destaque; destaque
  * escuro demais (papel claro) clareia no mesmo matiz até ler sobre a placa.

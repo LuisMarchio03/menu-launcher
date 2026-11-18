@@ -77,7 +77,7 @@ fun AppIcon(
         IconShape.OUTLINE -> Modifier
         IconShape.CIRCLE -> Modifier.background(Color(color).copy(alpha = .16f), CircleShape)
         IconShape.SQUARE -> Modifier.background(Color(color).copy(alpha = .16f), RoundedCornerShape(size * .28f))
-        // placa opaca no padrão da ALOY/Atlas; o aro fino a separa de papel de parede escuro
+        // placa escura opaca; o aro fino a separa de papel de parede escuro
         IconShape.PLATE -> RoundedCornerShape(size * .26f).let { r ->
             Modifier.background(Color(plate!!.fill), r).border(Dp.Hairline, Color(plate.ring), r)
         }

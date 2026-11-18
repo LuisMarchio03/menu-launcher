@@ -55,7 +55,7 @@ class IconResolverTest {
     }
 
     @Test fun desenhosDoLuisPeloPacoteEPeloNome() {
-        assertEquals(IconSource.Own("aloy"), resolveIcon(AppKey("com.luismarchio.aloy", "Main", 0), "ALOY", null, filter) { true })
+        assertEquals(IconSource.Own("nerd"), resolveIcon(AppKey("com.brendon.apenasumnerd", "Main", 0), "ApenasUmNerd", null, filter) { true })
         listOf("Atlas" to "atlas", "Macronaut" to "macronaut", "Quire" to "quire", "RecipeBox" to "recipebox", "Lista Compras" to "lista_compras", "Lista de Compras" to "lista_compras")
             .forEach { (label, icon) -> assertEquals(label, IconSource.Own(icon), resolveIcon(webapk("9"), label, null, filter) { true }) }
     }
