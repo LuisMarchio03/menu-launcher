@@ -51,7 +51,6 @@ val OWN_ICONS: Map<String, String> = mapOf(
     "com.brendon978.menulauncher" to "glitch",
     "com.brendon.buildgarage" to "garagem",
     "com.brendon.apenasumnerd" to "nerd",
-    "com.luismarchio.aloy" to "aloy",
     "dev.macronaut.app" to "macronaut",
     "com.brendon978.patronus" to "patronus",
     "br.com.starapp.patronusbarbearia" to "barbearia",

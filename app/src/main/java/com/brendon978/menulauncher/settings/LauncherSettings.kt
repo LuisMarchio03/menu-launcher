@@ -14,7 +14,7 @@ enum class BlockPosition { BOTTOM, MIDDLE, TOP }
 
 /**
  * Ícone só no contorno (o original), dentro de um círculo ou quadrado cheio e translúcido, ou em placa
- * escura opaca no padrão da ALOY e do Atlas (símbolo na cor do traço, ver plateColors).
+ * escura opaca (símbolo na cor do traço, ver plateColors).
  */
 enum class IconShape { OUTLINE, CIRCLE, SQUARE, PLATE }
 

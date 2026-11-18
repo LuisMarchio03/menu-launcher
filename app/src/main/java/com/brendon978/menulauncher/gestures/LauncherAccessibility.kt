@@ -57,7 +57,7 @@ class LauncherAccessibility : AccessibilityService() {
         private val _isOn = MutableStateFlow(false)
         val isOn: StateFlow<Boolean> = _isOn
 
-        /** Uma ação por vez: duas ao mesmo tempo (gesto e ALOY) não podem desligar o serviço da outra. */
+        /** Uma ação por vez: duas ao mesmo tempo (dois gestos seguidos) não podem desligar o serviço da outra. */
         private val busy = Mutex()
 
         private const val CONNECT_TIMEOUT_MS = 3_000L

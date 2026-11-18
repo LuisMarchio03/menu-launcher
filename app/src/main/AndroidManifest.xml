@@ -2,11 +2,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
-    <!-- Só apps assinados com a mesma chave (a ALOY) acessam o AloyProvider. -->
-    <permission
-        android:name="com.brendon978.menulauncher.permission.ALOY"
-        android:protectionLevel="signature" />
-
     <uses-permission android:name="android.permission.SET_WALLPAPER" />
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
@@ -72,11 +67,6 @@
             </intent-filter>
         </activity>
 
-        <provider
-            android:name=".aloy.AloyProvider"
-            android:authorities="com.brendon978.menulauncher.aloy"
-            android:exported="true"
-            android:permission="com.brendon978.menulauncher.permission.ALOY" />
         <provider
             android:name="androidx.core.content.FileProvider"
             android:authorities="${applicationId}.updates"
